@@ -1,19 +1,21 @@
-JDBC配置文件：
+## JDBC配置文件：
 默认使用properties文件进行配置
 默认文件路径为resources/jdbc. properties
 
+`
 driver=com.mysql.cj.jdbc.Driver
 url=jdbc:mysql://10.100.1.232:3306/bdcc_dev?useUnicode=true&characterEncoding=UTF-8&zeroDateTimeBehavior=convertToNull&serverTimezone=UTC
 username=erlitech
 password=1q2w3e4R
 #是否允许返回值为null，如不允许，则用空字符串""替换null
 allowResultNull=0
+`
 
 
-XdbUtil常用方法：
+## XdbUtil常用方法：
 
 `
-/**
+    /**
      * 查询多条记录
      *
      * @param xql xql对象
